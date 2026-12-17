@@ -161,7 +161,7 @@
     <!-- Subtitle -->
     <text x="170" y="160" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
           font-size="18" font-weight="400" fill="url(#subtitleGradient)">
-      Bank Feed Integrations & Account Aggregation Ecosystem
+      Bank Feed Integrations &amp; Account Aggregation Ecosystem
     </text>
     
     <!-- Tagline badges -->
