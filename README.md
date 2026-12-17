@@ -57,7 +57,7 @@ The **Open Banking & Bank Feed Aggregation market** is estimated at **$15–25B 
 
 ## 🛠️ Open-Source GitHub Projects
 
-| Project | Stars | Description | Language | License | Best For |
+| Project | GitHub_Stars | Description | Language | License | Best For |
 |---------|-------|-------------|----------|---------|----------|
 | **[swissknife-banking-sdk](https://github.com/swissknife-banking/swissknife-banking-sdk)** | [![Stars](https://img.shields.io/github/stars/swissknife-banking/swissknife-banking-sdk?style=social)](https://github.com/swissknife-banking/swissknife-banking-sdk/stargazers) | Open-source **Rust SDK for Open Banking** supporting Plaid, TrueLayer, Teller, GoCardless, Yapily, and MX. | Rust | MIT | Rust developers wanting unified banking provider interface |
 | **[fin-infra](https://github.com/nfraxlab/fin-infra)** | [![Stars](https://img.shields.io/github/stars/nfraxlab/fin-infra?style=social)](https://github.com/nfraxlab/fin-infra/stargazers) | Open-source **unified banking integration library** with **Teller (default)** and **Plaid (alternate)** providers. Teller: cert-based mTLS, **free tier (100 connections/month)**, $0.25 after — US-only 4,000+ banks. | Python | MIT | Python developers wanting unified interface with Teller's free tier for MVP |
@@ -68,7 +68,7 @@ The **Open Banking & Bank Feed Aggregation market** is estimated at **$15–25B 
 | **[SlipScan / Bank Adapters](https://github.com/slipscan/slipscan)** | [![Stars](https://img.shields.io/github/stars/slipscan/slipscan?style=social)](https://github.com/slipscan/slipscan/stargazers) | Open-source **bank scraper framework** that inverts the aggregator model—**the scraper runs on your machine, in your session, with credentials that never leave your OS keychain**. Rust-based `BankScraper` trait with credential isolation via `vault.use_with` closure. Egress restricted to bank endpoints. | Rust | MIT | Privacy-focused developers wanting auditable, self-hosted bank scrapers |
 | **[beancount-openbanking-io](https://github.com/beancount/openbanking-io)** | [![Stars](https://img.shields.io/github/stars/beancount/openbanking-io?style=social)](https://github.com/beancount/openbanking-io/stargazers) | Open-source Beancount/beangulp importer for open-banking.io—**zero-knowledge PSD2 bank sync for EEA & UK banks**. Transactions arrive as zero-knowledge encrypted envelopes decrypted locally with a key only you hold. No eIDAS certificate, no per-account daily rate-limit wall. | Python | MIT | Beancount users wanting PSD2 bank sync without GoCardless/Nordigen rate limits |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. ⭐
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. ⭐
 
 ### Additional Strong Open-Source Options
 
